@@ -1,0 +1,31 @@
+D:\All Harry Potter parts\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.exe
+D:\All Harry Potter parts\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.deps.json
+D:\All Harry Potter parts\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.runtimeconfig.json
+D:\All Harry Potter parts\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.dll
+D:\All Harry Potter parts\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.pdb
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.AssemblyInfoInputs.cache
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.AssemblyInfo.cs
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.csproj.CoreCompileInputs.cache
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.dll
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\refint\SocietyManagementSystem.dll
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.pdb
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.genruntimeconfig.cache
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\ref\SocietyManagementSystem.dll
+D:\All Harry Potter parts\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyM.F1FA37E7.Up2Date
+D:\Desktop App\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.exe
+D:\Desktop App\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.deps.json
+D:\Desktop App\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.runtimeconfig.json
+D:\Desktop App\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.dll
+D:\Desktop App\SocietyManagementSystem\bin\Debug\net10.0-windows\SocietyManagementSystem.pdb
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.AssemblyInfoInputs.cache
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.AssemblyInfo.cs
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.csproj.CoreCompileInputs.cache
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.sourcelink.json
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.dll
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\refint\SocietyManagementSystem.dll
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.pdb
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyManagementSystem.genruntimeconfig.cache
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\ref\SocietyManagementSystem.dll
+D:\Desktop App\SocietyManagementSystem\obj\Debug\net10.0-windows\SocietyM.F1FA37E7.Up2Date
